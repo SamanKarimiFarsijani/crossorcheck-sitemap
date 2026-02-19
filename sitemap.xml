@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset 
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:xhtml="http://www.w3.org/1999/xhtml">
+
+  <!-- Homepage -->
+  <url>
+    <loc>https://www.crossorcheck.com/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.crossorcheck.com/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.crossorcheck.com/de"/>
+  </url>
+
+  <!-- Contact -->
+  <url>
+    <loc>https://www.crossorcheck.com/contact-us</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.crossorcheck.com/contact-us"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.crossorcheck.com/de/contact-us"/>
+  </url>
+
+  <!-- Blog -->
+  <url>
+    <loc>https://www.crossorcheck.com/blog</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.crossorcheck.com/blog"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.crossorcheck.com/de/blog"/>
+  </url>
+
+  <!-- Pricing -->
+  <url>
+    <loc>https://www.crossorcheck.com/pricing</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.crossorcheck.com/pricing"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.crossorcheck.com/de/pricing"/>
+  </url>
+
+  <!-- Browse -->
+  <url>
+    <loc>https://www.crossorcheck.com/aircrafts-browse/all</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.crossorcheck.com/aircrafts-browse/all"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.crossorcheck.com/de/aircrafts-browse/all"/>
+  </url>
+
+  <!-- Content -->
+  <url>
+    <loc>https://www.crossorcheck.com/what-is-cross-checking-aviation</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.crossorcheck.com/what-is-cross-checking-aviation"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.crossorcheck.com/de/what-is-cross-checking-aviation"/>
+  </url>
+
+  <url>
+    <loc>https://www.crossorcheck.com/aviation-safety-training-platform</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.crossorcheck.com/aviation-safety-training-platform"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.crossorcheck.com/de/aviation-safety-training-platform"/>
+  </url>
+
+  <url>
+    <loc>https://www.crossorcheck.com/about-crossorcheck-platform</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.crossorcheck.com/about-crossorcheck-platform"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.crossorcheck.com/de/about-crossorcheck-platform"/>
+  </url>
+
+  <!-- Blog Post -->
+  <url>
+    <loc>https://www.crossorcheck.com/post/innovative-checklists-management</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.crossorcheck.com/post/innovative-checklists-management"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.crossorcheck.com/de/post/innovative-checklists-management"/>
+  </url>
+
+  <!-- Aircraft -->
+  <url>
+    <loc>https://www.crossorcheck.com/aircraft/a320-ceo-cfm-56-5</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.crossorcheck.com/aircraft/a320-ceo-cfm-56-5"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.crossorcheck.com/de/aircraft/a320-ceo-cfm-56-5"/>
+  </url>
+
+  <url>
+    <loc>https://www.crossorcheck.com/aircraft/da40-ng-nxi</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.crossorcheck.com/aircraft/da40-ng-nxi"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.crossorcheck.com/de/aircraft/da40-ng-nxi"/>
+  </url>
+
+  <url>
+    <loc>https://www.crossorcheck.com/aircraft/dg-1001e-neo</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.crossorcheck.com/aircraft/dg-1001e-neo"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.crossorcheck.com/de/aircraft/dg-1001e-neo"/>
+  </url>
+
+  <!-- Partners -->
+  <url>
+    <loc>https://www.crossorcheck.com/partners/dg-aviation</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.crossorcheck.com/partners/dg-aviation"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.crossorcheck.com/de/partners/dg-aviation"/>
+  </url>
+
+  <url>
+    <loc>https://www.crossorcheck.com/partners/montana-training</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.crossorcheck.com/partners/montana-training"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.crossorcheck.com/de/partners/montana-training"/>
+  </url>
+
+  <url>
+    <loc>https://www.crossorcheck.com/partners/tfc-aviation</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.crossorcheck.com/partners/tfc-aviation"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.crossorcheck.com/de/partners/tfc-aviation"/>
+  </url>
+
+</urlset>
